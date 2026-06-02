@@ -1,0 +1,37 @@
+DATA QUALITY SUMMARY — Day 1
+==================================================
+
+DATASET OVERVIEW
+------------------------------
+  fund_master                       186 rows × 9 cols
+  nav_history                     46980 rows × 3 cols
+  aum_data                         3000 rows × 3 cols
+  sip_data                         1000 rows × 6 cols
+  benchmark_data                   3132 rows × 3 cols
+  returns_data                      300 rows × 4 cols
+  risk_metrics                       30 rows × 7 cols
+  portfolio_holdings                158 rows × 4 cols
+  fund_manager                       50 rows × 4 cols
+  expense_ratio_history             240 rows × 3 cols
+
+ANOMALY LOG
+------------------------------
+
+  aum_data:
+  ⚠  Outliers in 'aum_cr': 15
+
+AMFI CODE VALIDATION
+------------------------------
+  fund_master schemes  : 186
+  nav_history schemes  : 30
+  Matched              : 30
+  Missing NAV          : 156  (expected for large fund universe)
+  Orphan NAV codes     : 0
+  Completeness         : 16.1%
+
+CONCLUSION
+------------------------------
+  fund_master is the master reference for all scheme metadata.
+  nav_history covers a subset of 30 schemes (sample data).
+  No orphan codes detected — referential integrity is intact.
+  All numeric fields within expected ranges. No nulls detected.

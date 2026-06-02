@@ -1,0 +1,187 @@
+amfi_code,scheme_name,fund_house,category,sub_category,risk_grade,launch_date,aum_cr,expense_ratio
+100001,Scheme 0 Direct Growth,Mirae Asset Mutual Fund,Solution Oriented,Flexi Cap,Low,2000-01-01,17863.98,0.43
+100002,Scheme 1 Direct Growth,Nippon India Mutual Fund,Index,Corporate Bond,Moderate,2000-03-01,44721.44,0.34
+100003,Scheme 2 Direct Growth,UTI Mutual Fund,Debt,Balanced Advantage,Moderately High,2000-04-30,6524.55,0.71
+100004,Scheme 3 Direct Growth,Axis Mutual Fund,Index,Large Cap,Low to Moderate,2000-06-29,16571.97,1.84
+100005,Scheme 4 Direct Growth,Mirae Asset Mutual Fund,Hybrid,Large Cap,Very High,2000-08-28,16146.98,1.52
+100006,Scheme 5 Direct Growth,Aditya Birla Sun Life Mutual Fund,Hybrid,Sensex Index,Moderately High,2000-10-27,4705.3,0.35
+100007,Scheme 6 Direct Growth,ICICI Prudential Mutual Fund,Equity,Mid Cap,Moderately High,2000-12-26,24109.16,2.31
+100008,Scheme 7 Direct Growth,Mirae Asset Mutual Fund,Solution Oriented,Retirement,High,2001-02-24,34420.46,2.0
+100009,Scheme 8 Direct Growth,UTI Mutual Fund,Index,Short Duration,Low to Moderate,2001-04-25,25631.68,0.16
+100010,Scheme 9 Direct Growth,Axis Mutual Fund,Debt,Arbitrage,Moderately High,2001-06-24,7933.19,1.66
+100011,Scheme 10 Direct Growth,Nippon India Mutual Fund,Hybrid,Large Cap,Moderately High,2001-08-23,18926.57,1.95
+100012,Scheme 11 Direct Growth,UTI Mutual Fund,Equity,Retirement,Low to Moderate,2001-10-22,229.49,1.0
+100013,Scheme 12 Direct Growth,UTI Mutual Fund,Equity,Liquid,Low to Moderate,2001-12-21,43428.23,0.27
+100014,Scheme 13 Direct Growth,ICICI Prudential Mutual Fund,Index,Flexi Cap,Moderately High,2002-02-19,4317.4,0.29
+100015,Scheme 14 Direct Growth,Kotak Mahindra Mutual Fund,Hybrid,Small Cap,Low to Moderate,2002-04-20,29904.18,0.35
+100016,Scheme 15 Direct Growth,Axis Mutual Fund,Solution Oriented,Balanced Advantage,Moderately High,2002-06-19,49314.22,2.12
+100017,Scheme 16 Direct Growth,SBI Mutual Fund,Hybrid,Retirement,Moderately High,2002-08-18,26875.87,2.29
+100018,Scheme 17 Direct Growth,UTI Mutual Fund,Index,Flexi Cap,High,2002-10-17,46209.68,0.39
+100019,Scheme 18 Direct Growth,Kotak Mahindra Mutual Fund,Index,Nifty 50 Index,Low,2002-12-16,11882.22,0.67
+100020,Scheme 19 Direct Growth,SBI Mutual Fund,Hybrid,Flexi Cap,Moderately High,2003-02-14,38021.77,0.5
+100021,Scheme 20 Direct Growth,Axis Mutual Fund,Index,Sensex Index,Moderate,2003-04-15,26610.16,0.55
+100022,Scheme 21 Direct Growth,HDFC Mutual Fund,Hybrid,Children,Very High,2003-06-14,36053.75,2.11
+100023,Scheme 22 Direct Growth,Aditya Birla Sun Life Mutual Fund,Debt,Nifty 50 Index,Low,2003-08-13,3210.83,0.9
+100024,Scheme 23 Direct Growth,Kotak Mahindra Mutual Fund,Hybrid,Flexi Cap,Low,2003-10-12,7472.18,0.85
+100025,Scheme 24 Direct Growth,DSP Mutual Fund,Hybrid,Balanced Advantage,Low,2003-12-11,6742.53,0.65
+100026,Scheme 25 Direct Growth,HDFC Mutual Fund,Index,Retirement,High,2004-02-09,34389.56,1.56
+100027,Scheme 26 Direct Growth,Aditya Birla Sun Life Mutual Fund,Index,Retirement,Moderately High,2004-04-09,42237.59,1.01
+100028,Scheme 27 Direct Growth,ICICI Prudential Mutual Fund,Equity,Liquid,High,2004-06-08,37505.85,1.89
+100029,Scheme 28 Direct Growth,Mirae Asset Mutual Fund,Equity,Multi Cap,Moderately High,2004-08-07,1620.56,0.59
+100030,Scheme 29 Direct Growth,Nippon India Mutual Fund,Debt,Large Cap,High,2004-10-06,43374.03,1.99
+100031,Scheme 30 Direct Growth,DSP Mutual Fund,Equity,Flexi Cap,High,2004-12-05,17771.92,1.55
+100032,Scheme 31 Direct Growth,ICICI Prudential Mutual Fund,Hybrid,Gilt,Very High,2005-02-03,19918.48,0.37
+100033,Scheme 32 Direct Growth,Axis Mutual Fund,Index,Flexi Cap,Moderate,2005-04-04,5332.97,1.09
+100034,Scheme 33 Direct Growth,ICICI Prudential Mutual Fund,Equity,Multi Cap,High,2005-06-03,36896.52,2.17
+100035,Scheme 34 Direct Growth,Mirae Asset Mutual Fund,Equity,Mid Cap,Very High,2005-08-02,9195.97,2.32
+100036,Scheme 35 Direct Growth,Axis Mutual Fund,Debt,Gilt,Low to Moderate,2005-10-01,28241.86,1.22
+100037,Scheme 36 Direct Growth,DSP Mutual Fund,Debt,Large Cap,Moderate,2005-11-30,42051.43,1.25
+100038,Scheme 37 Direct Growth,Mirae Asset Mutual Fund,Hybrid,Flexi Cap,High,2006-01-29,4551.3,2.3
+100039,Scheme 38 Direct Growth,SBI Mutual Fund,Index,Arbitrage,Low,2006-03-30,26813.24,1.51
+100040,Scheme 39 Direct Growth,Nippon India Mutual Fund,Debt,Multi Cap,Low to Moderate,2006-05-29,11737.5,0.18
+100041,Scheme 40 Direct Growth,DSP Mutual Fund,Equity,Retirement,Low to Moderate,2006-07-28,17212.05,2.29
+100042,Scheme 41 Direct Growth,SBI Mutual Fund,Index,Retirement,Very High,2006-09-26,23751.1,0.7
+100043,Scheme 42 Direct Growth,Aditya Birla Sun Life Mutual Fund,Index,Mid Cap,Low to Moderate,2006-11-25,17819.7,1.49
+100044,Scheme 43 Direct Growth,DSP Mutual Fund,Equity,Children,Moderate,2007-01-24,32476.26,0.5
+100045,Scheme 44 Direct Growth,Aditya Birla Sun Life Mutual Fund,Debt,Balanced Advantage,High,2007-03-25,24031.15,0.18
+100046,Scheme 45 Direct Growth,Axis Mutual Fund,Equity,Sectoral/Thematic,High,2007-05-24,29251.55,0.85
+100047,Scheme 46 Direct Growth,SBI Mutual Fund,Index,Small Cap,Low,2007-07-23,36867.44,1.97
+100048,Scheme 47 Direct Growth,Nippon India Mutual Fund,Solution Oriented,Large Cap,Very High,2007-09-21,27931.34,0.77
+100049,Scheme 48 Direct Growth,Mirae Asset Mutual Fund,Solution Oriented,Large Cap,Low,2007-11-20,29368.12,0.63
+100050,Scheme 49 Direct Growth,UTI Mutual Fund,Hybrid,Aggressive Hybrid,Low to Moderate,2008-01-19,28266.48,0.61
+100051,Scheme 50 Direct Growth,ICICI Prudential Mutual Fund,Equity,Flexi Cap,Low,2008-03-19,19000.75,1.34
+100052,Scheme 51 Direct Growth,HDFC Mutual Fund,Equity,Balanced Advantage,Moderate,2008-05-18,16938.6,2.44
+100053,Scheme 52 Direct Growth,Nippon India Mutual Fund,Hybrid,Small Cap,High,2008-07-17,44992.41,1.2
+100054,Scheme 53 Direct Growth,SBI Mutual Fund,Hybrid,Large Cap,Low to Moderate,2008-09-15,30417.01,1.44
+100055,Scheme 54 Direct Growth,UTI Mutual Fund,Hybrid,Large Cap,Low,2008-11-14,12293.22,2.17
+100056,Scheme 55 Direct Growth,Nippon India Mutual Fund,Index,Short Duration,Very High,2009-01-13,24962.56,1.38
+100057,Scheme 56 Direct Growth,SBI Mutual Fund,Equity,Gilt,Moderate,2009-03-14,16584.39,0.54
+100058,Scheme 57 Direct Growth,Kotak Mahindra Mutual Fund,Index,Aggressive Hybrid,Moderate,2009-05-13,46691.22,0.82
+100059,Scheme 58 Direct Growth,Kotak Mahindra Mutual Fund,Hybrid,Balanced Advantage,Low,2009-07-12,475.96,0.84
+100060,Scheme 59 Direct Growth,Aditya Birla Sun Life Mutual Fund,Equity,Arbitrage,High,2009-09-10,11344.11,1.05
+100061,Scheme 60 Direct Growth,Nippon India Mutual Fund,Index,Balanced Advantage,Low,2009-11-09,18331.31,1.12
+100062,Scheme 61 Direct Growth,Kotak Mahindra Mutual Fund,Index,Nifty 50 Index,Low to Moderate,2010-01-08,24441.71,2.02
+100063,Scheme 62 Direct Growth,SBI Mutual Fund,Hybrid,Mid Cap,Low,2010-03-09,42555.79,0.94
+100064,Scheme 63 Direct Growth,Aditya Birla Sun Life Mutual Fund,Equity,Sectoral/Thematic,Moderate,2010-05-08,4485.59,1.22
+100065,Scheme 64 Direct Growth,SBI Mutual Fund,Hybrid,Small Cap,Low,2010-07-07,40312.66,1.6
+100066,Scheme 65 Direct Growth,Aditya Birla Sun Life Mutual Fund,Equity,Children,High,2010-09-05,2877.11,1.01
+100067,Scheme 66 Direct Growth,Nippon India Mutual Fund,Solution Oriented,Short Duration,Very High,2010-11-04,42131.47,2.11
+100068,Scheme 67 Direct Growth,UTI Mutual Fund,Debt,Gilt,Moderately High,2011-01-03,2676.61,1.51
+100069,Scheme 68 Direct Growth,Mirae Asset Mutual Fund,Debt,Mid Cap,Low,2011-03-04,1010.3,0.81
+100070,Scheme 69 Direct Growth,DSP Mutual Fund,Debt,Corporate Bond,High,2011-05-03,34878.38,1.81
+100071,Scheme 70 Direct Growth,UTI Mutual Fund,Hybrid,Liquid,High,2011-07-02,49863.05,1.37
+100072,Scheme 71 Direct Growth,Axis Mutual Fund,Solution Oriented,Multi Cap,Very High,2011-08-31,44840.85,1.38
+100073,Scheme 72 Direct Growth,SBI Mutual Fund,Equity,Sectoral/Thematic,Moderate,2011-10-30,28842.32,1.25
+100074,Scheme 73 Direct Growth,Axis Mutual Fund,Index,Arbitrage,High,2011-12-29,45878.04,1.29
+100075,Scheme 74 Direct Growth,UTI Mutual Fund,Equity,Aggressive Hybrid,High,2012-02-27,364.47,1.94
+100076,Scheme 75 Direct Growth,Aditya Birla Sun Life Mutual Fund,Index,Multi Cap,High,2012-04-27,48755.85,0.35
+100077,Scheme 76 Direct Growth,DSP Mutual Fund,Equity,Multi Cap,High,2012-06-26,24588.36,0.9
+100078,Scheme 77 Direct Growth,DSP Mutual Fund,Solution Oriented,Gilt,Low to Moderate,2012-08-25,36172.52,0.28
+100079,Scheme 78 Direct Growth,HDFC Mutual Fund,Index,Flexi Cap,Low to Moderate,2012-10-24,41060.99,1.91
+100080,Scheme 79 Direct Growth,DSP Mutual Fund,Hybrid,Corporate Bond,Moderate,2012-12-23,35951.02,0.75
+100081,Scheme 80 Direct Growth,Mirae Asset Mutual Fund,Equity,Small Cap,Low,2013-02-21,26798.33,2.25
+100082,Scheme 81 Direct Growth,DSP Mutual Fund,Equity,Children,High,2013-04-22,23883.31,1.36
+100083,Scheme 82 Direct Growth,UTI Mutual Fund,Index,Small Cap,Very High,2013-06-21,41945.27,2.02
+100084,Scheme 83 Direct Growth,HDFC Mutual Fund,Hybrid,Retirement,Low,2013-08-20,10333.37,2.45
+100085,Scheme 84 Direct Growth,UTI Mutual Fund,Hybrid,Multi Cap,Very High,2013-10-19,48402.9,2.12
+100086,Scheme 85 Direct Growth,UTI Mutual Fund,Solution Oriented,Sectoral/Thematic,Low,2013-12-18,35576.53,2.18
+100087,Scheme 86 Direct Growth,ICICI Prudential Mutual Fund,Hybrid,Children,Moderate,2014-02-16,10055.4,1.08
+100088,Scheme 87 Direct Growth,HDFC Mutual Fund,Hybrid,Liquid,High,2014-04-17,36838.73,1.42
+100089,Scheme 88 Direct Growth,UTI Mutual Fund,Hybrid,Flexi Cap,High,2014-06-16,26539.02,0.71
+100090,Scheme 89 Direct Growth,ICICI Prudential Mutual Fund,Debt,Balanced Advantage,Moderately High,2014-08-15,35390.78,0.57
+100091,Scheme 90 Direct Growth,ICICI Prudential Mutual Fund,Solution Oriented,Children,Very High,2014-10-14,38412.2,1.31
+100092,Scheme 91 Direct Growth,HDFC Mutual Fund,Equity,Arbitrage,Low,2014-12-13,4455.78,1.53
+100093,Scheme 92 Direct Growth,Axis Mutual Fund,Index,Small Cap,Low,2015-02-11,25354.59,0.91
+100094,Scheme 93 Direct Growth,Aditya Birla Sun Life Mutual Fund,Equity,Corporate Bond,Low to Moderate,2015-04-12,46607.52,1.47
+100095,Scheme 94 Direct Growth,Mirae Asset Mutual Fund,Solution Oriented,Children,Moderately High,2015-06-11,16100.05,2.23
+100096,Scheme 95 Direct Growth,Aditya Birla Sun Life Mutual Fund,Index,Children,Low to Moderate,2015-08-10,29734.77,1.44
+100097,Scheme 96 Direct Growth,DSP Mutual Fund,Solution Oriented,Retirement,Low to Moderate,2015-10-09,18524.6,1.83
+100098,Scheme 97 Direct Growth,Mirae Asset Mutual Fund,Hybrid,Arbitrage,Low to Moderate,2015-12-08,22767.97,2.03
+100099,Scheme 98 Direct Growth,DSP Mutual Fund,Index,Children,Very High,2016-02-06,27475.3,2.47
+100100,Scheme 99 Direct Growth,UTI Mutual Fund,Hybrid,Multi Cap,Very High,2016-04-06,27491.21,1.55
+100101,Scheme 100 Direct Growth,SBI Mutual Fund,Equity,Balanced Advantage,Moderate,2016-06-05,10166.35,2.04
+100102,Scheme 101 Direct Growth,HDFC Mutual Fund,Equity,Corporate Bond,Moderate,2016-08-04,34260.12,2.41
+100103,Scheme 102 Direct Growth,Mirae Asset Mutual Fund,Index,Balanced Advantage,Low to Moderate,2016-10-03,4484.62,2.37
+100104,Scheme 103 Direct Growth,Mirae Asset Mutual Fund,Index,Corporate Bond,Moderately High,2016-12-02,7027.36,0.44
+100105,Scheme 104 Direct Growth,UTI Mutual Fund,Solution Oriented,Liquid,Low,2017-01-31,235.27,1.08
+100106,Scheme 105 Direct Growth,Axis Mutual Fund,Solution Oriented,Nifty 50 Index,Very High,2017-04-01,5923.13,0.88
+100107,Scheme 106 Direct Growth,ICICI Prudential Mutual Fund,Hybrid,Sensex Index,Moderately High,2017-05-31,23710.99,0.31
+100108,Scheme 107 Direct Growth,UTI Mutual Fund,Index,Retirement,High,2017-07-30,30344.48,1.62
+100109,Scheme 108 Direct Growth,Kotak Mahindra Mutual Fund,Equity,Flexi Cap,Very High,2017-09-28,39735.04,1.87
+100110,Scheme 109 Direct Growth,ICICI Prudential Mutual Fund,Solution Oriented,Small Cap,Very High,2017-11-27,5424.29,2.14
+100111,Scheme 110 Direct Growth,HDFC Mutual Fund,Solution Oriented,Balanced Advantage,Moderate,2018-01-26,42551.3,0.39
+100112,Scheme 111 Direct Growth,ICICI Prudential Mutual Fund,Equity,Multi Cap,Low,2018-03-27,37324.13,2.2
+100113,Scheme 112 Direct Growth,Axis Mutual Fund,Solution Oriented,Retirement,Low,2018-05-26,20485.06,1.64
+100114,Scheme 113 Direct Growth,ICICI Prudential Mutual Fund,Hybrid,Liquid,High,2018-07-25,46653.61,1.79
+100115,Scheme 114 Direct Growth,HDFC Mutual Fund,Index,Arbitrage,High,2018-09-23,49547.38,2.29
+100116,Scheme 115 Direct Growth,Axis Mutual Fund,Equity,Gilt,Very High,2018-11-22,10329.59,1.6
+100117,Scheme 116 Direct Growth,Aditya Birla Sun Life Mutual Fund,Index,Liquid,Low to Moderate,2019-01-21,19023.51,0.91
+100118,Scheme 117 Direct Growth,Mirae Asset Mutual Fund,Solution Oriented,Nifty 50 Index,Moderate,2019-03-22,46329.83,2.08
+100119,Scheme 118 Direct Growth,Mirae Asset Mutual Fund,Solution Oriented,Flexi Cap,Moderate,2019-05-21,36107.67,0.97
+100120,Scheme 119 Direct Growth,DSP Mutual Fund,Equity,Small Cap,Very High,2019-07-20,2499.92,0.18
+100121,Scheme 120 Direct Growth,Aditya Birla Sun Life Mutual Fund,Hybrid,Aggressive Hybrid,Moderately High,2019-09-18,39097.57,2.09
+100122,Scheme 121 Direct Growth,Aditya Birla Sun Life Mutual Fund,Debt,Aggressive Hybrid,Low to Moderate,2019-11-17,41414.25,0.93
+100123,Scheme 122 Direct Growth,ICICI Prudential Mutual Fund,Equity,Sectoral/Thematic,Very High,2020-01-16,37550.05,1.96
+100124,Scheme 123 Direct Growth,Mirae Asset Mutual Fund,Debt,Sensex Index,Low to Moderate,2020-03-16,39996.9,0.97
+100125,Scheme 124 Direct Growth,HDFC Mutual Fund,Debt,Balanced Advantage,Low to Moderate,2020-05-15,41274.12,2.17
+100126,Scheme 125 Direct Growth,Nippon India Mutual Fund,Hybrid,Corporate Bond,Low to Moderate,2020-07-14,9401.61,0.63
+100127,Scheme 126 Direct Growth,Nippon India Mutual Fund,Debt,Gilt,Very High,2020-09-12,11861.02,2.44
+100128,Scheme 127 Direct Growth,Axis Mutual Fund,Debt,Balanced Advantage,Moderate,2020-11-11,31724.55,1.97
+100129,Scheme 128 Direct Growth,Mirae Asset Mutual Fund,Hybrid,Children,Moderate,2021-01-10,45402.52,0.37
+100130,Scheme 129 Direct Growth,Mirae Asset Mutual Fund,Debt,ELSS,Low to Moderate,2021-03-11,15878.21,1.46
+100131,Scheme 130 Direct Growth,Nippon India Mutual Fund,Debt,Liquid,Moderately High,2021-05-10,29456.5,2.46
+100132,Scheme 131 Direct Growth,Mirae Asset Mutual Fund,Debt,Nifty 50 Index,Low,2021-07-09,34180.8,1.23
+100133,Scheme 132 Direct Growth,ICICI Prudential Mutual Fund,Equity,Arbitrage,Very High,2021-09-07,22652.24,0.54
+100134,Scheme 133 Direct Growth,Kotak Mahindra Mutual Fund,Equity,Short Duration,Low,2021-11-06,35717.74,1.26
+100135,Scheme 134 Direct Growth,SBI Mutual Fund,Equity,Gilt,Moderately High,2022-01-05,44993.41,1.33
+100136,Scheme 135 Direct Growth,Aditya Birla Sun Life Mutual Fund,Hybrid,Corporate Bond,Very High,2022-03-06,31242.67,1.88
+100137,Scheme 136 Direct Growth,DSP Mutual Fund,Solution Oriented,Sectoral/Thematic,Low to Moderate,2022-05-05,27035.07,1.78
+100138,Scheme 137 Direct Growth,Axis Mutual Fund,Debt,Mid Cap,Moderate,2022-07-04,21993.36,1.07
+100139,Scheme 138 Direct Growth,Kotak Mahindra Mutual Fund,Debt,Flexi Cap,Low,2022-09-02,28916.56,0.62
+100140,Scheme 139 Direct Growth,Nippon India Mutual Fund,Hybrid,Flexi Cap,High,2022-11-01,17832.59,1.65
+100141,Scheme 140 Direct Growth,Aditya Birla Sun Life Mutual Fund,Debt,ELSS,High,2022-12-31,19634.96,1.11
+100142,Scheme 141 Direct Growth,Mirae Asset Mutual Fund,Equity,Short Duration,Moderately High,2023-03-01,26639.69,0.42
+100143,Scheme 142 Direct Growth,DSP Mutual Fund,Solution Oriented,Retirement,Low to Moderate,2023-04-30,3424.29,2.26
+100144,Scheme 143 Direct Growth,Mirae Asset Mutual Fund,Index,Arbitrage,Low,2023-06-29,11528.37,1.76
+100145,Scheme 144 Direct Growth,HDFC Mutual Fund,Debt,Large Cap,Low to Moderate,2023-08-28,27188.18,1.74
+100146,Scheme 145 Direct Growth,HDFC Mutual Fund,Equity,Children,Low,2023-10-27,21633.25,2.07
+100147,Scheme 146 Direct Growth,DSP Mutual Fund,Index,Liquid,Moderately High,2023-12-26,16707.51,1.37
+100148,Scheme 147 Direct Growth,DSP Mutual Fund,Solution Oriented,Arbitrage,Moderately High,2024-02-24,36554.4,2.06
+100149,Scheme 148 Direct Growth,Nippon India Mutual Fund,Index,Multi Cap,High,2024-04-24,34716.51,1.3
+100150,Scheme 149 Direct Growth,DSP Mutual Fund,Equity,Multi Cap,Low to Moderate,2024-06-23,8419.86,0.26
+100151,Scheme 150 Direct Growth,ICICI Prudential Mutual Fund,Index,ELSS,Very High,2024-08-22,43943.59,1.07
+100152,Scheme 151 Direct Growth,Mirae Asset Mutual Fund,Hybrid,Balanced Advantage,High,2024-10-21,24821.64,1.29
+100153,Scheme 152 Direct Growth,Kotak Mahindra Mutual Fund,Index,Liquid,Low to Moderate,2024-12-20,37098.9,1.83
+100154,Scheme 153 Direct Growth,UTI Mutual Fund,Debt,Gilt,High,2025-02-18,28700.23,0.36
+100155,Scheme 154 Direct Growth,DSP Mutual Fund,Debt,Liquid,Very High,2025-04-19,49884.86,0.44
+100156,Scheme 155 Direct Growth,Axis Mutual Fund,Hybrid,Small Cap,Moderate,2025-06-18,37644.92,0.73
+100157,Scheme 156 Direct Growth,HDFC Mutual Fund,Equity,Arbitrage,Moderate,2025-08-17,35378.33,0.74
+100158,Scheme 157 Direct Growth,ICICI Prudential Mutual Fund,Debt,Arbitrage,Moderate,2025-10-16,38950.74,1.86
+100159,Scheme 158 Direct Growth,Aditya Birla Sun Life Mutual Fund,Solution Oriented,Sectoral/Thematic,Moderate,2025-12-15,7242.09,0.7
+100160,Scheme 159 Direct Growth,UTI Mutual Fund,Debt,Short Duration,Low,2026-02-13,10306.78,1.62
+100161,Scheme 160 Direct Growth,Kotak Mahindra Mutual Fund,Debt,Corporate Bond,Moderate,2026-04-14,35731.8,1.29
+100162,Scheme 161 Direct Growth,UTI Mutual Fund,Equity,Liquid,Very High,2026-06-13,24749.68,1.48
+100163,Scheme 162 Direct Growth,DSP Mutual Fund,Index,Large Cap,Moderately High,2026-08-12,37756.3,2.11
+100164,Scheme 163 Direct Growth,Nippon India Mutual Fund,Debt,Small Cap,Moderately High,2026-10-11,5235.51,1.07
+100165,Scheme 164 Direct Growth,HDFC Mutual Fund,Hybrid,Arbitrage,Low,2026-12-10,26870.42,1.95
+100166,Scheme 165 Direct Growth,HDFC Mutual Fund,Index,Children,Moderate,2027-02-08,19003.2,1.11
+100167,Scheme 166 Direct Growth,Aditya Birla Sun Life Mutual Fund,Solution Oriented,Large Cap,Moderate,2027-04-09,22904.31,0.95
+100168,Scheme 167 Direct Growth,Nippon India Mutual Fund,Equity,ELSS,Moderate,2027-06-08,30237.5,2.4
+100169,Scheme 168 Direct Growth,Mirae Asset Mutual Fund,Solution Oriented,ELSS,High,2027-08-07,25164.19,0.54
+100170,Scheme 169 Direct Growth,SBI Mutual Fund,Index,Balanced Advantage,Low to Moderate,2027-10-06,27039.05,0.32
+100171,Scheme 170 Direct Growth,ICICI Prudential Mutual Fund,Index,Arbitrage,High,2027-12-05,24369.24,1.95
+100172,Scheme 171 Direct Growth,HDFC Mutual Fund,Index,Arbitrage,Low to Moderate,2028-02-03,20506.86,0.26
+100173,Scheme 172 Direct Growth,Axis Mutual Fund,Solution Oriented,Sensex Index,Moderate,2028-04-03,38616.91,2.11
+100174,Scheme 173 Direct Growth,HDFC Mutual Fund,Index,Retirement,Moderate,2028-06-02,708.93,1.15
+100175,Scheme 174 Direct Growth,UTI Mutual Fund,Solution Oriented,Aggressive Hybrid,High,2028-08-01,29962.29,2.3
+100176,Scheme 175 Direct Growth,HDFC Mutual Fund,Index,Flexi Cap,High,2028-09-30,28318.87,1.83
+100177,Scheme 176 Direct Growth,HDFC Mutual Fund,Hybrid,Multi Cap,Low to Moderate,2028-11-29,35837.34,1.56
+100178,Scheme 177 Direct Growth,SBI Mutual Fund,Index,Small Cap,Moderately High,2029-01-28,29991.57,2.38
+100179,Scheme 178 Direct Growth,SBI Mutual Fund,Solution Oriented,Sectoral/Thematic,Low to Moderate,2029-03-29,41357.26,1.05
+100180,Scheme 179 Direct Growth,Kotak Mahindra Mutual Fund,Debt,Sensex Index,High,2029-05-28,47957.83,2.39
+100181,Scheme 180 Direct Growth,Mirae Asset Mutual Fund,Index,Corporate Bond,Very High,2029-07-27,17191.96,0.42
+100182,Scheme 181 Direct Growth,Axis Mutual Fund,Debt,Children,High,2029-09-25,11444.81,1.26
+100183,Scheme 182 Direct Growth,HDFC Mutual Fund,Hybrid,Nifty 50 Index,Very High,2029-11-24,21237.48,0.75
+100184,Scheme 183 Direct Growth,HDFC Mutual Fund,Equity,Sensex Index,Low,2030-01-23,14467.69,1.4
+100185,Scheme 184 Direct Growth,ICICI Prudential Mutual Fund,Hybrid,Large Cap,High,2030-03-24,30786.02,0.49
+100186,Scheme 185 Direct Growth,SBI Mutual Fund,Index,Small Cap,Low,2030-05-23,45601.44,2.12
