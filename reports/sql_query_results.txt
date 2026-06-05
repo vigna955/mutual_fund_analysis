@@ -1,0 +1,181 @@
+DAY 2 - SQL QUERY RESULTS
+======================================================================
+
+
+Q1 - Top 5 Funds by AUM
+------------------------------------------------------------
+       fund_house                                           scheme_name category  aum_crore  expense_ratio_pct  morningstar_rating
+   Mirae Asset MF Mirae Asset Emerging Bluechip Fund - Regular - Growth   Equity    49046.0               1.52                   5
+Kotak Mahindra MF         Kotak Emerging Equity Fund - Regular - Growth   Equity    47469.0               1.56                   4
+  Nippon India MF        Nippon India Small Cap Fund - Regular - Growth   Equity    43630.0               1.53                   4
+  DSP Mutual Fund            DSP Top 100 Equity Fund - Regular - Growth   Equity    41828.0               1.54                   5
+  UTI Mutual Fund                   UTI Mid Cap Fund - Regular - Growth   Equity    41728.0               1.51                   5
+
+Q2 - Avg NAV per Month (2024)
+------------------------------------------------------------
+              fund_house month_name  avg_nav  trading_days
+Aditya Birla Sun Life MF    January   270.96            69
+Aditya Birla Sun Life MF   February   273.30            63
+Aditya Birla Sun Life MF      March   280.18            63
+Aditya Birla Sun Life MF      April   276.95            66
+Aditya Birla Sun Life MF        May   288.50            69
+Aditya Birla Sun Life MF       June   291.85            60
+Aditya Birla Sun Life MF       July   287.19            69
+Aditya Birla Sun Life MF     August   282.88            66
+Aditya Birla Sun Life MF  September   289.12            63
+Aditya Birla Sun Life MF    October   289.58            69
+Aditya Birla Sun Life MF   November   299.75            63
+Aditya Birla Sun Life MF   December   301.01            66
+        Axis Mutual Fund    January    68.02            92
+        Axis Mutual Fund   February    66.69            84
+        Axis Mutual Fund      March    68.76            84
+        Axis Mutual Fund      April    70.92            88
+        Axis Mutual Fund        May    72.03            92
+        Axis Mutual Fund       June    71.40            80
+        Axis Mutual Fund       July    73.57            92
+        Axis Mutual Fund     August    75.58            88
+
+Q3 - SIP Inflow YoY Growth
+------------------------------------------------------------
+year  total_sip_crore  avg_monthly_crore  avg_yoy_growth_pct  peak_monthly
+2022         149437.0           12453.08                 NaN       13573.0
+2023         184763.0           15396.92               23.49       17610.0
+2024         269781.0           22481.75               45.69       26459.0
+2025         335740.0           27978.33               25.19       31002.0
+
+Q4 - SIP Transactions by State
+------------------------------------------------------------
+         state city_tier  num_txns  total_cr  avg_sip_amt  unique_investors
+     Telangana       T30      1656      1.86      11244.0               396
+       Gujarat       T30      1653      1.84      11119.0               409
+   West Bengal       T30      1638      1.75      10681.0               402
+         Delhi       T30      1606      1.71      10656.0               395
+   Maharashtra       T30      1062      1.16      10959.0               247
+ Uttar Pradesh       B30      1073      1.15      10751.0               269
+Madhya Pradesh       B30       923      1.08      11684.0               205
+        Punjab       B30       936      1.06      11316.0               222
+Madhya Pradesh       T30       873      0.99      11338.0               215
+     Karnataka       T30       854      0.96      11218.0               183
+    Tamil Nadu       B30       848      0.96      11284.0               207
+        Punjab       T30       856      0.95      11154.0               205
+       Haryana       B30       913      0.93      10212.0               204
+     Rajasthan       T30       802      0.90      11181.0               207
+       Haryana       T30       777      0.89      11394.0               182
+
+Q5 - Funds with Expense Ratio < 1%
+------------------------------------------------------------
+amfi_code                                          scheme_name               fund_house    plan  expense_ratio_pct  sharpe_ratio  return_3yr_pct
+   118636 Nippon India Gilt Securities Fund - Regular - Growth          Nippon India MF Regular               0.55          1.33            5.31
+   100025         HDFC Short Term Debt Fund - Regular - Growth         HDFC Mutual Fund Regular               0.56          1.84            7.37
+   120844                 Kotak Liquid Fund - Regular - Growth        Kotak Mahindra MF Regular               0.60          6.18            6.18
+   119552             SBI Bluechip Fund - Direct Plan - Growth          SBI Mutual Fund  Direct               0.66          0.81           11.30
+   119599            SBI Small Cap Fund - Direct Plan - Growth          SBI Mutual Fund  Direct               0.72          0.93           23.14
+   118633        Nippon India Large Cap Fund - Direct - Growth          Nippon India MF  Direct               0.72          0.88           12.33
+   120507             ICICI Pru Liquid Fund - Regular - Growth      ICICI Prudential MF Regular               0.74          7.68            7.68
+   119093                 Axis Bluechip Fund - Direct - Growth         Axis Mutual Fund  Direct               0.75          0.87           12.14
+   119120         SBI Magnum Gilt Fund - Regular Plan - Growth          SBI Mutual Fund Regular               0.77          1.52            6.07
+   125498    HDFC Mid-Cap Opportunities Fund - Direct - Growth         HDFC Mutual Fund  Direct               0.78          0.80           15.29
+   101208                  ABSL Liquid Fund - Regular - Growth Aditya Birla Sun Life MF Regular               0.79          5.14            5.14
+   120504            ICICI Pru Bluechip Fund - Direct - Growth      ICICI Prudential MF  Direct               0.80          1.03           14.41
+   118635                       Nippon India ETF Nifty 50 BeES          Nippon India MF  Direct               0.89          0.91           11.77
+   125497             HDFC Top 100 Fund - Direct Plan - Growth         HDFC Mutual Fund  Direct               0.92          0.96           13.38
+
+Q6 - Top 5 Funds by 3-Year Return
+------------------------------------------------------------
+                                   scheme_name               fund_house  return_3yr_pct  benchmark_3yr_pct  excess_return  sharpe_ratio  max_drawdown_pct
+    SBI Small Cap Fund - Regular Plan - Growth          SBI Mutual Fund           23.39              22.16           1.23          0.94            -13.35
+     SBI Small Cap Fund - Direct Plan - Growth          SBI Mutual Fund           23.14              22.01           1.13          0.93            -24.78
+        ABSL Small Cap Fund - Regular - Growth Aditya Birla Sun Life MF           22.38              20.54           1.84          0.90            -23.61
+        Axis Small Cap Fund - Regular - Growth         Axis Mutual Fund           20.98              20.47           0.51          0.84            -14.45
+Nippon India Small Cap Fund - Regular - Growth          Nippon India MF           20.15              19.35           0.80          0.81            -30.87
+
+Q7 - AUM Growth by Fund House
+------------------------------------------------------------
+              fund_house       date  aum_lakh_crore  aum_crore
+Aditya Birla Sun Life MF 2022-03-31            2.78   278000.0
+Aditya Birla Sun Life MF 2022-09-30            2.85   285000.0
+Aditya Birla Sun Life MF 2023-03-31            2.75   275000.0
+Aditya Birla Sun Life MF 2023-09-30            3.08   308000.0
+Aditya Birla Sun Life MF 2024-03-31            3.40   340000.0
+Aditya Birla Sun Life MF 2024-09-30            3.62   362000.0
+Aditya Birla Sun Life MF 2024-12-31            3.84   384000.0
+Aditya Birla Sun Life MF 2025-03-31            3.85   385000.0
+Aditya Birla Sun Life MF 2025-12-31            4.60   460000.0
+        Axis Mutual Fund 2022-03-31            2.50   250000.0
+        Axis Mutual Fund 2022-09-30            2.40   240000.0
+        Axis Mutual Fund 2023-03-31            2.41   241000.0
+        Axis Mutual Fund 2023-09-30            2.60   260000.0
+        Axis Mutual Fund 2024-03-31            2.80   280000.0
+        Axis Mutual Fund 2024-09-30            2.90   290000.0
+        Axis Mutual Fund 2024-12-31            3.00   300000.0
+        Axis Mutual Fund 2025-03-31            3.10   310000.0
+        Axis Mutual Fund 2025-12-31            3.50   350000.0
+         DSP Mutual Fund 2022-03-31            1.10   110000.0
+         DSP Mutual Fund 2022-09-30            1.12   112000.0
+
+Q8 - Avg SIP Amount by Age Group
+------------------------------------------------------------
+age_group gender  num_txns  unique_investors  avg_sip_amt  total_cr
+    18-25 Female      1041               237      10969.0      1.14
+    18-25   Male      1908               469      10944.0      2.09
+    26-35 Female      2647               632      10948.0      2.90
+    26-35   Male      5416              1305      11006.0      5.96
+    36-45 Female      1619               393      10778.0      1.75
+    36-45   Male      3307               792      10938.0      3.62
+    46-55 Female       757               195      10898.0      0.82
+    46-55   Male      1543               369      11254.0      1.74
+      56+ Female       530               132      10691.0      0.57
+      56+   Male       948               238      12069.0      1.14
+
+Q9 - Funds Beating Benchmark (Alpha)
+------------------------------------------------------------
+                                          scheme_name               fund_house category  return_3yr_pct  benchmark_3yr_pct  alpha  beta             label
+         HDFC Short Term Debt Fund - Regular - Growth         HDFC Mutual Fund     Debt            7.37               5.39   1.98  0.44 Mild Outperformer
+        Kotak Emerging Equity Fund - Regular - Growth        Kotak Mahindra MF   Equity           18.23              16.32   1.91  1.00 Mild Outperformer
+             ICICI Pru Liquid Fund - Regular - Growth      ICICI Prudential MF     Debt            7.68               5.83   1.85  0.26 Mild Outperformer
+               Kotak Flexicap Fund - Regular - Growth        Kotak Mahindra MF   Equity           15.65              13.80   1.85  0.95 Mild Outperformer
+               ABSL Small Cap Fund - Regular - Growth Aditya Birla Sun Life MF   Equity           22.38              20.54   1.84  0.97 Mild Outperformer
+           DSP Top 100 Equity Fund - Regular - Growth          DSP Mutual Fund   Equity           12.82              11.00   1.82  0.91 Mild Outperformer
+                       Nippon India ETF Nifty 50 BeES          Nippon India MF   Equity           11.77               9.97   1.80  1.04 Mild Outperformer
+                UTI Flexi Cap Fund - Regular - Growth          UTI Mutual Fund   Equity           15.34              13.55   1.79  1.00 Mild Outperformer
+             SBI Bluechip Fund - Direct Plan - Growth          SBI Mutual Fund   Equity           11.30               9.52   1.78  0.87 Mild Outperformer
+        Nippon India Large Cap Fund - Direct - Growth          Nippon India MF   Equity           12.33              10.63   1.70  1.02 Mild Outperformer
+Mirae Asset Emerging Bluechip Fund - Regular - Growth           Mirae Asset MF   Equity           14.56              12.86   1.70  0.99 Mild Outperformer
+        Mirae Asset Large Cap Fund - Regular - Growth           Mirae Asset MF   Equity           14.81              13.19   1.62  0.96 Mild Outperformer
+         SBI Magnum Gilt Fund - Regular Plan - Growth          SBI Mutual Fund     Debt            6.07               4.47   1.60  0.22 Mild Outperformer
+                 Kotak Liquid Fund - Regular - Growth        Kotak Mahindra MF     Debt            6.18               4.66   1.52  0.47 Mild Outperformer
+                 Axis Bluechip Fund - Direct - Growth         Axis Mutual Fund   Equity           12.14              10.71   1.43  0.87 Mild Outperformer
+                  Axis Midcap Fund - Regular - Growth         Axis Mutual Fund   Equity           15.18              13.76   1.42  1.00 Mild Outperformer
+                Axis Bluechip Fund - Regular - Growth         Axis Mutual Fund   Equity           11.84              10.43   1.41  0.91 Mild Outperformer
+        ABSL Frontline Equity Fund - Regular - Growth Aditya Birla Sun Life MF   Equity           13.78              12.44   1.34  1.03 Mild Outperformer
+               Kotak Bluechip Fund - Regular - Growth        Kotak Mahindra MF   Equity           12.25              10.98   1.27  0.93 Mild Outperformer
+           SBI Small Cap Fund - Regular Plan - Growth          SBI Mutual Fund   Equity           23.39              22.16   1.23  0.89 Mild Outperformer
+                  ABSL Liquid Fund - Regular - Growth Aditya Birla Sun Life MF     Debt            5.14               3.96   1.18  0.43 Mild Outperformer
+            SBI Small Cap Fund - Direct Plan - Growth          SBI Mutual Fund   Equity           23.14              22.01   1.13  1.04 Mild Outperformer
+             HDFC Top 100 Fund - Direct Plan - Growth         HDFC Mutual Fund   Equity           13.38              12.25   1.13  0.97 Mild Outperformer
+                  UTI Mid Cap Fund - Regular - Growth          UTI Mutual Fund   Equity           15.61              14.49   1.12  0.92 Mild Outperformer
+                   DSP Midcap Fund - Regular - Growth          DSP Mutual Fund   Equity           17.16              16.14   1.02  0.98 Mild Outperformer
+   HDFC Mid-Cap Opportunities Fund - Regular - Growth         HDFC Mutual Fund   Equity           16.58              15.63   0.95  0.91 Mild Outperformer
+           UTI Nifty 50 Index Fund - Regular - Growth          UTI Mutual Fund   Equity           12.10              11.17   0.93  0.90 Mild Outperformer
+    HDFC Mid-Cap Opportunities Fund - Direct - Growth         HDFC Mutual Fund   Equity           15.29              14.39   0.90  1.04 Mild Outperformer
+             ICICI Pru Midcap Fund - Regular - Growth      ICICI Prudential MF   Equity           18.08              17.19   0.89  1.00 Mild Outperformer
+ Nippon India Gilt Securities Fund - Regular - Growth          Nippon India MF     Debt            5.31               4.42   0.89  0.37 Mild Outperformer
+            ICICI Pru Bluechip Fund - Direct - Growth      ICICI Prudential MF   Equity           14.41              13.53   0.88  1.03 Mild Outperformer
+            SBI Bluechip Fund - Regular Plan - Growth          SBI Mutual Fund   Equity           12.36              11.49   0.87  0.89 Mild Outperformer
+       Nippon India Large Cap Fund - Regular - Growth          Nippon India MF   Equity           14.00              13.14   0.86  0.88 Mild Outperformer
+       Nippon India Small Cap Fund - Regular - Growth          Nippon India MF   Equity           20.15              19.35   0.80  1.03 Mild Outperformer
+            HDFC Top 100 Fund - Regular Plan - Growth         HDFC Mutual Fund   Equity           14.84              14.06   0.78  0.97 Mild Outperformer
+                DSP Small Cap Fund - Regular - Growth          DSP Mutual Fund   Equity           20.08              19.39   0.69  0.98 Mild Outperformer
+           ICICI Pru Bluechip Fund - Regular - Growth      ICICI Prudential MF   Equity           11.54              10.88   0.66  0.96 Mild Outperformer
+    ICICI Pru Value Discovery Fund - Regular - Growth      ICICI Prudential MF   Equity           14.76              14.21   0.55  0.92 Mild Outperformer
+        Mirae Asset Tax Saver Fund - Regular - Growth           Mirae Asset MF   Equity           13.58              13.04   0.54  0.98 Mild Outperformer
+               Axis Small Cap Fund - Regular - Growth         Axis Mutual Fund   Equity           20.98              20.47   0.51  1.00 Mild Outperformer
+
+Q10 - Top Sectors in Portfolio Holdings
+------------------------------------------------------------
+    sector  funds_holding  num_holdings  avg_weight_pct  total_weight_pct
+   Banking             30            60           10.87            652.26
+        IT             27            40           11.39            455.47
+    Pharma             22            38           10.72            407.45
+Automobile             26            33            9.81            323.65
+ Utilities             19            24           11.06            265.54
